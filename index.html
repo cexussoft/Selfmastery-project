@@ -1,0 +1,175 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="theme-color" content="#14243b">
+<title>The Self-Mastery Project | Build Greater Self-Regulation</title>
+<meta name="description" content="A practical educational programme for understanding recurring habits, strengthening self-regulation and building more intentional routines.">
+<style>
+:root{--navy:#14243b;--navy2:#0d1929;--gold:#d6ad58;--ivory:#f5f0e6;--ink:#182333;--muted:#687386;--terra:#b95c48;--line:#e4ddcf;--white:#fff}
+*{box-sizing:border-box}html{scroll-behavior:smooth}body{margin:0;background:var(--ivory);color:var(--ink);font:16px/1.65 Inter,ui-sans-serif,system-ui,-apple-system,BlinkMacSystemFont,"Segoe UI",sans-serif}
+a{color:inherit}.wrap{width:min(1120px,calc(100% - 40px));margin:auto}
+header{background:var(--navy2);color:var(--ivory);border-bottom:1px solid #ffffff20}
+.nav{height:76px;display:flex;align-items:center;justify-content:space-between;gap:20px}
+.brand{display:flex;align-items:center;gap:12px;font-weight:750;letter-spacing:.04em}.mark{width:38px;height:38px;border:1px solid var(--gold);border-radius:50%;display:grid;place-items:center;color:var(--gold);font-family:Georgia,serif;font-size:20px}
+.nav a{text-decoration:none;color:#e7e0d4;font-size:14px;margin-left:22px}
+.hero{background:radial-gradient(ellipse at 80% 20%,#284364 0%,transparent 40%),linear-gradient(135deg,var(--navy2),var(--navy));color:var(--ivory);padding:92px 0 86px}
+.hero-grid{display:grid;grid-template-columns:1.15fr .85fr;gap:60px;align-items:center}
+.eyebrow{color:var(--gold);text-transform:uppercase;letter-spacing:.18em;font-size:12px;font-weight:800}
+h1,h2,h3{font-family:Georgia,"Times New Roman",serif;line-height:1.12;font-weight:500}
+h1{font-size:clamp(42px,6vw,70px);margin:18px 0 22px;max-width:750px}
+.hero p{font-size:18px;color:#d7dce4;max-width:650px}
+.actions{display:flex;flex-wrap:wrap;gap:14px;margin-top:30px}
+.btn{display:inline-flex;align-items:center;justify-content:center;padding:14px 22px;border-radius:5px;text-decoration:none;font-weight:750;border:1px solid transparent;cursor:pointer}
+.btn-gold{background:var(--gold);color:#17243a}.btn-outline{border-color:#ffffff70;color:var(--ivory)}
+.note{font-size:13px!important;color:#b9c3d1!important;margin-top:18px}
+.hero-card{border:1px solid #d6ad5866;background:#ffffff09;border-radius:14px;padding:30px;box-shadow:0 22px 70px #0003}
+.hero-card .big{font:clamp(34px,4vw,50px)/1.1 Georgia,serif;color:var(--gold);margin:8px 0}
+.hero-card p{font-size:15px}.rule{height:1px;background:#ffffff2a;margin:22px 0}
+.section{padding:78px 0}.section-head{max-width:720px;margin-bottom:36px}.section h2{font-size:clamp(32px,4vw,46px);margin:10px 0 14px;color:var(--navy)}
+.lead{font-size:18px;color:#536072}.grid3{display:grid;grid-template-columns:repeat(3,1fr);gap:18px}
+.tile{background:#fffdf9;border:1px solid var(--line);border-radius:10px;padding:24px}
+.tile .num{color:var(--terra);font-weight:800;font-size:12px;letter-spacing:.12em}.tile h3{font-size:24px;color:var(--navy);margin:12px 0}
+.soft{background:#eee7da}.two{display:grid;grid-template-columns:1fr 1fr;gap:42px;align-items:start}
+.checks{padding:0;list-style:none}.checks li{padding:11px 0 11px 30px;border-bottom:1px solid var(--line);position:relative}.checks li:before{content:"✓";position:absolute;left:0;color:#92702d;font-weight:900}
+.timeline{display:grid;gap:12px}.step{display:grid;grid-template-columns:100px 1fr;gap:18px;background:#fffdf9;padding:18px;border:1px solid var(--line);border-radius:8px}.days{color:var(--terra);font-weight:800;font-size:13px}
+.pricing{display:grid;grid-template-columns:1fr 1fr;gap:20px;align-items:stretch}.price-card{background:#fffdf9;border:1px solid var(--line);border-radius:12px;padding:30px;position:relative}.price-card.vip{background:var(--navy);color:var(--ivory);border-color:var(--gold)}
+.price{font:52px/1 Georgia,serif;color:var(--navy);margin:14px 0}.vip .price{color:var(--gold)}.price small{font:14px/1.4 system-ui;color:var(--muted)}.vip .price small{color:#c7ced8}
+.pill{display:inline-block;background:#f0e5ca;color:#74551b;padding:5px 10px;border-radius:20px;font-size:11px;font-weight:800;text-transform:uppercase;letter-spacing:.08em}
+.vip .pill{background:#ffffff18;color:var(--gold)}.price-card ul{padding-left:20px}.price-card li{margin:8px 0}
+.qr-box{margin:20px 0 14px;padding:16px;background:var(--ivory);border:1px solid var(--line);border-radius:10px;text-align:center}
+.qr-box img{width:190px;max-width:100%;height:auto;border-radius:8px;display:block;margin:0 auto 10px;border:2px solid var(--navy)}
+.qr-box p{margin:0;font-size:13px;font-weight:700;color:var(--navy)}
+.disclaimer{background:#fff8e9;border-left:4px solid var(--gold);padding:18px 20px;border-radius:4px;color:#594a2c}
+.faq{border-top:1px solid var(--line);padding:20px 0}.faq h3{font:700 17px/1.4 system-ui;margin:0 0 7px;color:var(--navy)}
+.cta{background:var(--navy);color:var(--ivory);padding:72px 0;text-align:center}.cta h2{color:var(--ivory);max-width:750px;margin:12px auto}.cta p{color:#cbd2dc;max-width:650px;margin:16px auto}
+footer{background:var(--navy2);color:#c1c9d4;padding:30px 0;font-size:13px}.foot{display:flex;justify-content:space-between;gap:20px;flex-wrap:wrap}
+.small{font-size:13px;color:var(--muted)}.vip .small{color:#c7ced8}
+@media(max-width:760px){.nav{height:auto;min-height:70px}.nav .links{display:none}.hero{padding:64px 0}.hero-grid,.two,.pricing{grid-template-columns:1fr}.hero-grid{gap:34px}.grid3{grid-template-columns:1fr}.section{padding:58px 0}.step{grid-template-columns:1fr;gap:5px}.wrap{width:min(100% - 30px,1120px)}}
+</style>
+</head>
+<body>
+<header><div class="wrap nav">
+  <div class="brand"><span class="mark">S</span><span>THE SELF-MASTERY PROJECT</span></div>
+  <nav class="links"><a href="#approach">Our approach</a><a href="#programme">Programme</a><a href="#access">Access</a><a href="#questions">FAQs</a></nav>
+</div></header>
+
+<main>
+<section class="hero"><div class="wrap hero-grid">
+  <div>
+    <div class="eyebrow">A private educational experience · 16+</div>
+    <h1>Take a more intentional approach to the habits that shape your life.</h1>
+    <p>Understand recurring patterns, strengthen self-regulation and build practical routines that support the person you want to become — without shame, labels or unrealistic promises.</p>
+    <div class="actions"><a class="btn btn-gold" href="#access">Explore access options</a><a class="btn btn-outline" href="#approach">Discover the project</a></div>
+    <p class="note">Designed for people who want to understand their behaviour and make more deliberate choices. Participation is voluntary and private.</p>
+  </div>
+  <aside class="hero-card">
+    <div class="eyebrow">The central idea</div>
+    <div class="big">Awareness.<br>Discipline.<br>Consistency.</div>
+    <div class="rule"></div>
+    <p>A structured learning resource combining educational material, reflection and practical application.</p>
+    <p class="small">Available to eligible participants aged 16 and above. Additional safeguards apply to participants under 18.</p>
+  </aside>
+</div></section>
+
+<section class="section" id="approach"><div class="wrap">
+  <div class="section-head"><div class="eyebrow">Why this project exists</div><h2>Change begins with understanding — not self-judgement.</h2>
+  <p class="lead">Some habits can become repetitive, distracting or difficult to manage. The first step is to understand the patterns behind them and learn practical ways to respond more deliberately.</p></div>
+  <div class="grid3">
+    <article class="tile"><div class="num">01 / AWARENESS</div><h3>Recognise patterns</h3><p>Explore routines, environmental influences and situations that can shape repeated behaviour.</p></article>
+    <article class="tile"><div class="num">02 / SELF-REGULATION</div><h3>Practise deliberate choices</h3><p>Learn practical approaches to pause, reflect and respond with greater intention.</p></article>
+    <article class="tile"><div class="num">03 / CONSISTENCY</div><h3>Build sustainable routines</h3><p>Turn useful insights into realistic habits, personal boundaries and ongoing reflection.</p></article>
+  </div>
+</div></section>
+
+<section class="section soft"><div class="wrap two">
+  <div><div class="eyebrow">What you receive</div><h2>More than information. A framework for application.</h2><p class="lead">The project is designed to connect learning with everyday decisions and practical exercises.</p></div>
+  <ul class="checks">
+    <li>Educational book covering self-mastery and behaviour.</li>
+    <li>Personal guidelines for working through the material.</li>
+    <li>Reflection prompts and practical exercises where included in the final edition.</li>
+    <li>Programme updates and instructions for the next stage.</li>
+    <li>Optional VIP educational guidance and structured follow-up.</li>
+  </ul>
+</div></section>
+
+<section class="section" id="programme"><div class="wrap two">
+  <div><div class="eyebrow">Guided application</div><h2>A proposed 30-day learning journey.</h2><p class="lead">The guided programme is organised into four stages. It is a learning structure, not a promise of a particular outcome.</p>
+  <div class="disclaimer"><strong>Important:</strong> Individual experiences and progress differ. This is an educational programme, not therapy, diagnosis or emergency support.</div></div>
+  <div class="timeline">
+    <div class="step"><div class="days">DAYS 1–7</div><div><strong>Awareness and understanding</strong><br><span class="small">Identify patterns, routines and influences.</span></div></div>
+    <div class="step"><div class="days">DAYS 8–14</div><div><strong>Self-regulation</strong><br><span class="small">Practise deliberate responses and personal strategies.</span></div></div>
+    <div class="step"><div class="days">DAYS 15–21</div><div><strong>Behavioural restructuring</strong><br><span class="small">Develop healthier routines and supportive environments.</span></div></div>
+    <div class="step"><div class="days">DAYS 22–30</div><div><strong>Consistency and maintenance</strong><br><span class="small">Review progress and create a sustainable personal plan.</span></div></div>
+  </div>
+</div></section>
+
+<section class="section soft" id="access"><div class="wrap">
+  <div class="section-head"><div class="eyebrow">Choose your access</div><h2>Two ways to take part.</h2><p class="lead">Both options begin with the book and personal guidelines. VIP adds a defined period of guided educational support.</p></div>
+  <div class="pricing">
+    <article class="price-card">
+      <span class="pill">Standard</span><h3>Waitlist access</h3><div class="price">$50 <small>USD · one-time payment</small></div>
+      <ul><li>The Self-Mastery Project book.</li><li>Personal guidelines and getting-started instructions.</li><li>Programme release information.</li><li>Delivery within 48 hours after payment is verified.</li></ul>
+      <div class="qr-box">
+        <img src="QR code.jpg" alt="Self-Mastery Project WhatsApp Waitlist QR Code">
+        <p>Scan with your WhatsApp camera to join the waitlist group</p>
+      </div>
+      <p class="small">The waitlist package does not include individual tutor access.</p>
+    </article>
+    <article class="price-card vip">
+      <span class="pill">VIP option</span><h3>Guided access</h3><div class="price">$100 <small>USD · one-time payment</small></div>
+      <ul><li>Everything in Standard.</li><li>Participation in the proposed 30-day guided programme.</li><li>Priority access to the designated tutor.</li><li>Structured educational follow-up.</li><li>Access to the moderated VIP learning community.</li></ul>
+      <a class="btn btn-gold" href="https://wa.me/12272177227?text=Hello%2C%20I%20would%20like%20to%20enrol%20in%20the%20VIP%20Guided%20Access%20%28%24100%29%20option%20for%20The%20Self-Mastery%20Project." target="_blank" rel="noopener">Message on WhatsApp for VIP</a>
+      <p class="small">Tutor response hours and the support schedule will be disclosed before payment. This is not continuous or emergency availability.</p>
+    </article>
+  </div>
+  <p class="small" style="margin-top:18px">Prices are shown in USD. Any applicable taxes, payment fees, currency conversion and final checkout amount must be shown before payment.</p>
+</div></section>
+
+<section class="section" id="enrol"><div class="wrap two">
+  <div><div class="eyebrow">Joining the project</div><h2>A clear process from interest to access.</h2><p class="lead">Join the public waitlist via QR code for updates, or message directly on WhatsApp to complete VIP enrolment.</p></div>
+  <div class="tile"><ol>
+    <li>Review the package options, eligibility rules and policies.</li>
+    <li>For Waitlist access, scan the QR code above using your WhatsApp camera to join the community waitlist.</li>
+    <li>For VIP Guided Access, tap the WhatsApp button to message directly for payment instructions and schedule details.</li>
+    <li>Complete payment and submit confirmation through the designated channel.</li>
+    <li>Receive confirmation, digital materials within 48 hours of verified payment, and your VIP programme onboarding.</li>
+  </ol></div>
+</div></section>
+
+<section class="section soft"><div class="wrap two">
+  <div><div class="eyebrow">Privacy and participant care</div><h2>A respectful space, with clear boundaries.</h2><p class="lead">No one should have to disclose private experiences to prove they belong here.</p></div>
+  <ul class="checks">
+    <li>No shaming, harassment, humiliation or pressure to disclose.</li>
+    <li>No sharing screenshots, names or private stories outside the group.</li>
+    <li>Only information needed to administer access will be requested.</li>
+    <li>Moderators may remove members for serious or repeated rule violations.</li>
+    <li>Participants aged 16–17 require appropriate parent or guardian consent and additional safeguarding arrangements.</li>
+    <li>Do not use the group for crisis support or urgent health concerns.</li>
+  </ul>
+</div></section>
+
+<section class="section" id="questions"><div class="wrap">
+  <div class="section-head"><div class="eyebrow">Before you join</div><h2>Frequently asked questions</h2></div>
+  <div class="faq"><h3>Who can participate?</h3><p>People aged 16 and above. Participants under 18 must have appropriate parent or guardian consent and follow the additional safeguarding process.</p></div>
+  <div class="faq"><h3>When will I receive the book?</h3><p>Within 48 hours after your payment has been verified. The advertised delivery window should be confirmed before launch.</p></div>
+  <div class="faq"><h3>Is VIP support available 24/7?</h3><p>You may be able to submit questions at any time, but the tutor is not continuously available. Published response hours and expected response times will be provided before purchase.</p></div>
+  <div class="faq"><h3>Who is the tutor?</h3><p>The tutor's identity, relevant qualifications or experience, role and support boundaries must be published here before VIP enrolment opens.</p></div>
+  <div class="faq"><h3>What if the programme is delayed or I request a refund?</h3><p>The final refund and cancellation policy will be shown before payment and will comply with applicable consumer-protection requirements in the buyer's location.</p></div>
+  <div class="faq"><h3>Is this professional treatment?</h3><p>No. It is educational material and guided learning. It does not diagnose or treat a health condition and is not a replacement for qualified professional support.</p></div>
+</div></section>
+
+<section class="cta"><div class="wrap">
+  <div class="eyebrow">The next step starts with a decision</div><h2>Build awareness. Strengthen self-regulation. Practise consistency.</h2>
+  <p>Explore the access options and review the programme details before deciding whether to participate.</p>
+  <a class="btn btn-gold" href="#access">View access options</a>
+</div></section>
+</main>
+
+<footer><div class="wrap foot">
+  <div><strong>THE SELF-MASTERY PROJECT</strong><br>Educational guidance for more intentional living.</div>
+  <div>Privacy · Community rules · Refund policy<br><span class="small" style="color:#aab4c2">Final policy pages and contact details must be added before publication.</span></div>
+  <div>© 2026 The Self-Mastery Project</div>
+</div></footer>
+</body></html>
